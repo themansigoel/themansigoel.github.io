@@ -11,6 +11,7 @@ Apps by Mansi Agarwal for focus, learning, mindfulness, desktop comfort and puzz
 - [Mantra Chanting](https://themansigoel.github.io/mantra-chanting-web/): digital japa mala for iPhone and Apple Watch.
 
 ## Coming soon
+- [InkFlux](https://themansigoel.github.io/inkflux-web/): Mac Safari Web-to-EPUB clipper, two-page book reader, and PDF studio. Upcoming on Mac App Store.
 - [Traffic Rescue](https://themansigoel.github.io/traffic-rescue-web/): 64 car puzzles across five worlds. Version 1.0 is waiting for App Review, not yet available to download.
 
 [Contact](mailto:themansigoel@gmail.com). Use the product privacy and support pages for current details. No ratings, download totals or ranking guarantees are supplied here.
