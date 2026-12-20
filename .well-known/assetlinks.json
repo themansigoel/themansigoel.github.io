@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mantrachanting.android",
+      "sha256_cert_fingerprints": [
+        "9A:68:B8:D2:79:9C:10:90:63:0D:C9:28:30:52:D8:DC:79:A7:A4:D1:CB:89:A2:98:00:20:69:D6:85:63:25:19"
+      ]
+    }
+  }
+]
